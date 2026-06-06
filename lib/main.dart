@@ -22,11 +22,13 @@ class _MyAppState extends State<MyApp>{
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: "WEB TEXTIL",
+      title: "WEB TEXTILES",
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system,
       home: const HomePage(),
+      debugShowCheckedModeBanner: false,
     );
+    
   }
 }

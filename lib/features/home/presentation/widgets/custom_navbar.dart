@@ -11,6 +11,8 @@ class CustomNavbar extends StatelessWidget implements PreferredSizeWidget{
     bool isDesktop = ResponsiveLayout.isDesktop(context);
 
     return AppBar(
+      // Si es escritorio, es falso (oculta la hamburguesa). Si es móvil, es verdadero (la muestra).
+      automaticallyImplyLeading: !isDesktop,
       backgroundColor: Theme.of(context).brightness == Brightness.light
           ? AppColors.surfaceLight
           : AppColors.surfaceDark,

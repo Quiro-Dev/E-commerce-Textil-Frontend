@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:webtextil/features/home/presentation/widgets/custom_navbar.dart';
+import 'widgets/custom_navbar.dart';
+import 'widgets/home_banner.dart';
 
 class HomePage extends StatelessWidget{
   const HomePage({super.key});
@@ -11,12 +12,16 @@ class HomePage extends StatelessWidget{
       //El Drawer es el menu lateral que se abrirá en celulares
       drawer: Drawer(
         child: Center(
-          child: Text('Aqui irán las categorías en celular'),
+          child: Text('Aqui irán las categorías en celular')),
+      ),
+      //Se usa SingleChildScrollView para que la página pueda bajar si el contenido supera la pantalla 
+      body: SingleChildScrollView(
+        child: Column(
+          children: const [
+            HomeBanner(),
+          ],
         ),
-      ),
-      body: Center(
-        child: Text('Contenido principal del E-commerce'),
-      ),
+      )
     );
   }
 }
